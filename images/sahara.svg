@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img">
+<title>Dunes du Sahara au coucher du soleil</title>
+<defs>
+<linearGradient id="c" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#f08a4b"/>
+<stop offset="1" stop-color="#fbd9a0"/>
+</linearGradient>
+</defs>
+<rect width="800" height="500" fill="url(#c)"/>
+<circle cx="590" cy="190" r="55" fill="#fff1c9"/>
+<path d="M0 320Q200 210 420 310T800 270V500H0z" fill="#dd9a52" />
+<path d="M0 380Q260 270 480 370T800 340V500H0z" fill="#c97f3c" />
+<path d="M0 440Q200 380 430 440T800 410V500H0z" fill="#a9642c" />
+<g transform="translate(190 300)" fill="#5b3419">
+<path d="M0 20Q8 0 20 12Q30 -14 44 12Q58 14 60 24L72 2Q78 -6 88 2L86 8L78 8L66 34Q60 42 46 40L46 74H41L39 42H18L15 74H10L9 38Q0 32 0 20z"/>
+</g>
+<g transform="translate(290 300)" fill="#5b3419">
+<path d="M0 20Q8 0 20 12Q30 -14 44 12Q58 14 60 24L72 2Q78 -6 88 2L86 8L78 8L66 34Q60 42 46 40L46 74H41L39 42H18L15 74H10L9 38Q0 32 0 20z"/>
+</g>
+<g transform="translate(390 300)" fill="#5b3419">
+<path d="M0 20Q8 0 20 12Q30 -14 44 12Q58 14 60 24L72 2Q78 -6 88 2L86 8L78 8L66 34Q60 42 46 40L46 74H41L39 42H18L15 74H10L9 38Q0 32 0 20z"/>
+</g>
+</svg>

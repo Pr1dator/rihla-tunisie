@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img">
+<title>Amphithéâtre romain d'El Jem</title>
+<defs>
+<linearGradient id="c" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#7fbfe6"/>
+<stop offset="1" stop-color="#f6ead2"/>
+</linearGradient>
+</defs>
+<rect width="800" height="500" fill="url(#c)"/>
+<rect x="0" y="400" width="800" height="100" fill="#cfa76a" />
+<path d="M70 410V200L150 180V150H600V190L660 215L690 300L740 330V410z" fill="#c8924f" />
+<path d="M155 230V198a18 18 0 0 1 36 0V230z" fill="#6f4522" />
+<path d="M215 230V198a18 18 0 0 1 36 0V230z" fill="#6f4522" />
+<path d="M275 230V198a18 18 0 0 1 36 0V230z" fill="#6f4522" />
+<path d="M335 230V198a18 18 0 0 1 36 0V230z" fill="#6f4522" />
+<path d="M395 230V198a18 18 0 0 1 36 0V230z" fill="#6f4522" />
+<path d="M455 230V198a18 18 0 0 1 36 0V230z" fill="#6f4522" />
+<path d="M515 230V198a18 18 0 0 1 36 0V230z" fill="#6f4522" />
+<path d="M575 230V198a18 18 0 0 1 36 0V230z" fill="#6f4522" />
+<path d="M95 308V268a18 18 0 0 1 36 0V308z" fill="#6f4522" />
+<path d="M155 308V268a18 18 0 0 1 36 0V308z" fill="#6f4522" />
+<path d="M215 308V268a18 18 0 0 1 36 0V308z" fill="#6f4522" />
+<path d="M275 308V268a18 18 0 0 1 36 0V308z" fill="#6f4522" />
+<path d="M335 308V268a18 18 0 0 1 36 0V308z" fill="#6f4522" />
+<path d="M395 308V268a18 18 0 0 1 36 0V308z" fill="#6f4522" />
+<path d="M455 308V268a18 18 0 0 1 36 0V308z" fill="#6f4522" />
+<path d="M515 308V268a18 18 0 0 1 36 0V308z" fill="#6f4522" />
+<path d="M575 308V268a18 18 0 0 1 36 0V308z" fill="#6f4522" />
+<path d="M635 308V268a18 18 0 0 1 36 0V308z" fill="#6f4522" />
+<path d="M95 388V348a18 18 0 0 1 36 0V388z" fill="#6f4522" />
+<path d="M155 388V348a18 18 0 0 1 36 0V388z" fill="#6f4522" />
+<path d="M215 388V348a18 18 0 0 1 36 0V388z" fill="#6f4522" />
+<path d="M275 388V348a18 18 0 0 1 36 0V388z" fill="#6f4522" />
+<path d="M335 388V348a18 18 0 0 1 36 0V388z" fill="#6f4522" />
+<path d="M395 388V348a18 18 0 0 1 36 0V388z" fill="#6f4522" />
+<path d="M455 388V348a18 18 0 0 1 36 0V388z" fill="#6f4522" />
+<path d="M515 388V348a18 18 0 0 1 36 0V388z" fill="#6f4522" />
+<path d="M575 388V348a18 18 0 0 1 36 0V388z" fill="#6f4522" />
+<path d="M635 388V348a18 18 0 0 1 36 0V388z" fill="#6f4522" />
+<path d="M70 238H668" stroke="#a8743a" stroke-width="6"/>
+<path d="M70 318H700" stroke="#a8743a" stroke-width="6"/>
+<rect x="0" y="405" width="800" height="8" fill="#b58a4e" />
+</svg>

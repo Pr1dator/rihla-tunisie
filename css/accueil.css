@@ -1,0 +1,57 @@
+/* Page d'accueil */
+.banniere {
+  background-color: var(--sable);
+  padding: 60px 0;
+  margin-bottom: 50px;
+}
+
+.banniere .conteneur {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.banniere .conteneur > * {
+  flex: 1;
+  min-width: 0; /* empêche l'image de dépasser */
+}
+
+.banniere img {
+  border-radius: 8px;
+}
+
+.carousel-item img {
+  height: 420px;
+  object-fit: cover;
+  object-position: center 75%;
+}
+
+.carousel-caption {
+  background-color: rgba(14, 51, 80, 0.85);
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 12px;
+}
+
+.etapes {
+  display: flex;
+  gap: 24px;
+  padding-left: 20px;
+}
+
+.etapes li {
+  flex: 1;
+  padding-right: 20px;
+}
+
+@media (max-width: 700px) {
+  .banniere .conteneur,
+  .etapes {
+    flex-direction: column;
+  }
+
+  .carousel-item img {
+    height: 240px;
+  }
+}

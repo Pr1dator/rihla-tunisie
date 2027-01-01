@@ -1,0 +1,142 @@
+/* Styles communs à toutes les pages */
+:root {
+  --bleu: #17527f;
+  --bleu-fonce: #0e3350;
+  --sable: #f7f1e6;
+  --terre: #b3482b;
+  --texte: #2b2b2b;
+}
+
+body {
+  background-color: white;
+  color: var(--texte);
+  font-family: Verdana, Geneva, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+h1, h2, h3 {
+  color: var(--bleu-fonce);
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+img {
+  max-width: 100%;
+}
+
+.conteneur {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* En-tête et menu */
+.entete {
+  background-color: var(--bleu-fonce);
+}
+
+.entete .conteneur {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 12px;
+  padding-bottom: 12px;
+}
+
+.logo {
+  color: white;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 24px;
+  text-decoration: none;
+}
+
+.menu {
+  display: flex;
+  flex-wrap: wrap;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.menu a {
+  display: block;
+  color: white;
+  padding: 8px 12px;
+  text-decoration: none;
+  border-bottom: 3px solid transparent;
+}
+
+.menu a:hover,
+.menu a.actif {
+  border-bottom-color: #f0b45b;
+}
+
+/* Titre en haut des pages */
+.titre-page {
+  background-color: var(--sable);
+  padding: 40px 0;
+  margin-bottom: 40px;
+}
+
+.titre-page p {
+  margin-bottom: 0;
+}
+
+main {
+  padding-bottom: 60px;
+}
+
+section {
+  margin-bottom: 50px;
+}
+
+/* Grille utilisée pour les cartes */
+.grille {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+/* On adapte les boutons Bootstrap aux couleurs du site */
+.btn-primary {
+  background-color: var(--terre);
+  border-color: var(--terre);
+}
+
+.btn-primary:hover,
+.btn-primary:active {
+  background-color: #8c351e !important;
+  border-color: #8c351e !important;
+}
+
+/* Pied de page */
+.pied {
+  background-color: var(--bleu-fonce);
+  color: white;
+  padding: 24px 0;
+  text-align: center;
+}
+
+.pied p {
+  margin: 0;
+}
+
+/* Tablette */
+@media (max-width: 900px) {
+  .grille {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Téléphone */
+@media (max-width: 600px) {
+  .grille {
+    grid-template-columns: 1fr;
+  }
+
+  .menu a {
+    padding: 6px 8px;
+    font-size: 14px;
+  }
+}
