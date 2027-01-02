@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img">
+<title>Oasis de montagne de Chebika</title>
+<defs>
+<linearGradient id="c" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#8cc8e8"/>
+<stop offset="1" stop-color="#f8e8cc"/>
+</linearGradient>
+</defs>
+<rect width="800" height="500" fill="url(#c)"/>
+<path d="M0 260L130 110L240 220L380 70L520 230L640 120L800 250V500H0z" fill="#c58a55" />
+<path d="M0 330L160 200L330 320L500 190L800 340V500H0z" fill="#a96d3c" />
+<path d="M392 250h26L440 400H370z" fill="#d8f2f7" />
+<path d="M180 410Q400 360 640 410Q560 470 400 470T180 410z" fill="#3aa6a6" />
+<path d="M104.5 450Q116.6 360 106.7 270h7.700000000000001Q127.6 360 117.7 450z" fill="#7a5230" />
+<path transform="translate(110 270) rotate(-165) scale(1.1)" d="M0 0Q35 -22 80 8Q38 -4 0 0z" fill="#2f6b3f"/>
+<path transform="translate(110 270) rotate(-140) scale(1.1)" d="M0 0Q35 -22 80 8Q38 -4 0 0z" fill="#2f6b3f"/>
+<path transform="translate(110 270) rotate(-100) scale(1.1)" d="M0 0Q35 -22 80 8Q38 -4 0 0z" fill="#2f6b3f"/>
+<path transform="translate(110 270) rotate(-70) scale(1.1)" d="M0 0Q35 -22 80 8Q38 -4 0 0z" fill="#2f6b3f"/>
+<path transform="translate(110 270) rotate(-35) scale(1.1)" d="M0 0Q35 -22 80 8Q38 -4 0 0z" fill="#2f6b3f"/>
+<path transform="translate(110 270) rotate(-10) scale(1.1)" d="M0 0Q35 -22 80 8Q38 -4 0 0z" fill="#2f6b3f"/>
+<path transform="translate(110 270) rotate(20) scale(1.1)" d="M0 0Q35 -22 80 8Q38 -4 0 0z" fill="#2f6b3f"/>
+<path transform="translate(110 270) rotate(200) scale(1.1)" d="M0 0Q35 -22 80 8Q38 -4 0 0z" fill="#2f6b3f"/>
+<path d="M195.5 470Q205.4 400 197.3 330h6.3Q214.4 400 206.3 470z" fill="#7a5230" />
+<path transform="translate(200 330) rotate(-165) scale(0.9)" d="M0 0Q35 -22 80 8Q38 -4 0 0z" fill="#2f6b3f"/>
+<path transform="translate(200 330) rotate(-140) scale(0.9)" d="M0 0Q35 -22 80 8Q38 -4 0 0z" fill="#2f6b3f"/>
+<path transform="translate(200 330) rotate(-100) scale(0.9)" d="M0 0Q35 -22 80 8Q38 -4 0 0z" fill="#2f6b3f"/>
+<path transform="translate(200 330) rotate(-70) scale(0.9)" d="M0 0Q35 -22 80 8Q38 -4 0 0z" fill="#2f6b3f"/>
+<path transform="translate(200 330) rotate(-35) scale(0.9)" d="M0 0Q35 -22 80 8Q38 -4 0 0z" fill="#2f6b3f"/>
+<path transform="translate(200 330) rotate(-10) scale(0.9)" d="M0 0Q35 -22 80 8Q38 -4 0 0z" fill="#2f6b3f"/>
+<path transform="translate(200 330) rotate(20) scale(0.9)" d="M0 0Q35 -22 80 8Q38 -4 0 0z" fill="#2f6b3f"/>
+<path transform="translate(200 330) rotate(200) scale(0.9)" d="M0 0Q35 -22 80 8Q38 -4 0 0z" fill="#2f6b3f"/>
+<path d="M634 450Q647.2 355 636.4 260h8.4Q659.2 355 648.4 450z" fill="#7a5230" />
+<path transform="translate(640 260) rotate(-165) scale(1.2)" d="M0 0Q35 -22 80 8Q38 -4 0 0z" fill="#2f6b3f"/>
+<path transform="translate(640 260) rotate(-140) scale(1.2)" d="M0 0Q35 -22 80 8Q38 -4 0 0z" fill="#2f6b3f"/>
+<path transform="translate(640 260) rotate(-100) scale(1.2)" d="M0 0Q35 -22 80 8Q38 -4 0 0z" fill="#2f6b3f"/>
+<path transform="translate(640 260) rotate(-70) scale(1.2)" d="M0 0Q35 -22 80 8Q38 -4 0 0z" fill="#2f6b3f"/>
+<path transform="translate(640 260) rotate(-35) scale(1.2)" d="M0 0Q35 -22 80 8Q38 -4 0 0z" fill="#2f6b3f"/>
+<path transform="translate(640 260) rotate(-10) scale(1.2)" d="M0 0Q35 -22 80 8Q38 -4 0 0z" fill="#2f6b3f"/>
+<path transform="translate(640 260) rotate(20) scale(1.2)" d="M0 0Q35 -22 80 8Q38 -4 0 0z" fill="#2f6b3f"/>
+<path transform="translate(640 260) rotate(200) scale(1.2)" d="M0 0Q35 -22 80 8Q38 -4 0 0z" fill="#2f6b3f"/>
+<path d="M725 470Q736 395 727 320h7Q746 395 737 470z" fill="#7a5230" />
+<path transform="translate(730 320) rotate(-165) scale(1)" d="M0 0Q35 -22 80 8Q38 -4 0 0z" fill="#2f6b3f"/>
+<path transform="translate(730 320) rotate(-140) scale(1)" d="M0 0Q35 -22 80 8Q38 -4 0 0z" fill="#2f6b3f"/>
+<path transform="translate(730 320) rotate(-100) scale(1)" d="M0 0Q35 -22 80 8Q38 -4 0 0z" fill="#2f6b3f"/>
+<path transform="translate(730 320) rotate(-70) scale(1)" d="M0 0Q35 -22 80 8Q38 -4 0 0z" fill="#2f6b3f"/>
+<path transform="translate(730 320) rotate(-35) scale(1)" d="M0 0Q35 -22 80 8Q38 -4 0 0z" fill="#2f6b3f"/>
+<path transform="translate(730 320) rotate(-10) scale(1)" d="M0 0Q35 -22 80 8Q38 -4 0 0z" fill="#2f6b3f"/>
+<path transform="translate(730 320) rotate(20) scale(1)" d="M0 0Q35 -22 80 8Q38 -4 0 0z" fill="#2f6b3f"/>
+<path transform="translate(730 320) rotate(200) scale(1)" d="M0 0Q35 -22 80 8Q38 -4 0 0z" fill="#2f6b3f"/>
+<path d="M0 470Q400 440 800 470V500H0z" fill="#4b7a3c" />
+</svg>
